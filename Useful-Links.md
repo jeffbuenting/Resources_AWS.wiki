@@ -1,1 +1,1 @@
-EC2Instances.info  --- easily search and compare EC2 instances
+[EC2Instances.info](https://EC2Instances.info)  --- easily search and compare EC2 instances
