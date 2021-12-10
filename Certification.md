@@ -16,4 +16,6 @@ Well-Architected Application: [https://docs.aws.amazon.com/wellarchitected/lates
 Alot of exam questions come from AWS FAQ [https://aws.amazon.com/faqs/](https://aws.amazon.com/faqs/)
 * Get a list of exam AWS technologies on the Exam Prep description.
 
+can use Systems Manger and Config to study - [13 free features](https://aws.amazon.com/systems-manager/features/).  study.
+
 
