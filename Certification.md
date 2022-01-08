@@ -12,6 +12,8 @@ Well-Architected Application: [https://docs.aws.amazon.com/wellarchitected/lates
 
 
 ### Tips
+[https://aws.amazon.com/blogs/training-and-certification/tips-for-taking-an-aws-certification-exam-with-exam-labs/](https://aws.amazon.com/blogs/training-and-certification/tips-for-taking-an-aws-certification-exam-with-exam-labs/)
+
 #### Sysops
 Alot of exam questions come from AWS FAQ [https://aws.amazon.com/faqs/](https://aws.amazon.com/faqs/)
 * Get a list of exam AWS technologies on the Exam Prep description.
