@@ -18,6 +18,8 @@ https://techstudyslack.com/
 #### Labs on Exam?
 https://www.reddit.com/r/AWSCertifications/comments/rehsqo/aws_sysops_administrator_soac02_fail/
 
+https://digitalcloud.training/aws-sysops-administrator-exam-scenarios/
+
 
 ### Practice Exams
 https://d1.awsstatic.com/training-and-certification/docs-sysops-associate/AWS-Certified-SysOps-Administrator-Associate_Sample-Questions.pdf
