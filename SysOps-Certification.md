@@ -20,6 +20,12 @@ https://www.reddit.com/r/AWSCertifications/comments/rehsqo/aws_sysops_administra
 
 https://digitalcloud.training/aws-sysops-administrator-exam-scenarios/
 
+#### Practice Labs
+https://tutorialsdojo.com/sample-sysops-exam-lab-scenario-1-create-an-alarm-using-a-metric-filter/
+aws sysops sample questions pdf
+https://github.com/acantril/learn-cantrill-io-labs
+
+https://github.com/aws-samples/amazon-elasticsearch-intro-workshop
 
 ### Practice Exams
 https://d1.awsstatic.com/training-and-certification/docs-sysops-associate/AWS-Certified-SysOps-Administrator-Associate_Sample-Questions.pdf
