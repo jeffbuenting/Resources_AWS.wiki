@@ -11,6 +11,13 @@ https://github.com/marketplace/actions/configure-aws-credentials-action-for-gith
 https://docs.github.com/en/actions/deployment/security-hardening-your-deployments/configuring-openid-connect-in-amazon-web-services
 https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_create_oidc.html
 
+##### Troubleshooting Credentials
+  - Incorrect token audience : this needs to be sts.amazonaws.com.  if using the Github Configure AWS Credentials
+
+  - Not authorized to perform sts:AssumeRoleWithWebIdentity : This error can occur for multiple reasons:
+      The cloud administrator has not configured the project to use OIDC with GitLab.
+      The role is restricted from being run on the branch or tag (Note: the orgname and repo name are case sesitive)
+
 
 
 
