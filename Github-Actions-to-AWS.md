@@ -1,1 +1,16 @@
 Allows Github to push / configure AWS resources
+
+### Lambda
+
+AWS expects you to manually copy a zip file to your Lambda function whenever the code is update.  These are steps to configure a github action workflow to automatically zip and push the code to the function whenever the main branch is updated.
+
+https://blog.jakoblind.no/aws-lambda-github-actions/
+
+#### Credentials
+https://github.com/marketplace/actions/configure-aws-credentials-action-for-github-actions
+https://docs.github.com/en/actions/deployment/security-hardening-your-deployments/configuring-openid-connect-in-amazon-web-services
+https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_create_oidc.html
+
+
+
+
