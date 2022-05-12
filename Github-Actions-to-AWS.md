@@ -1,0 +1,1 @@
+Allows Github to push / configure AWS resources
