@@ -1,7 +1,15 @@
 Allows Github to push / configure AWS resources
 
 ### Required Steps
-1. add Secret to your repo
+1. add Secret to your repo (must be in each repo that will be pushing to an AWS Lambda Function)
+   * Secret is from AWS IAM
+2. Update IAM Role
+   * Role that allows Github repo to access the lambda function
+   * Permissions
+     * Needs to have the arn for the function added to the resource 
+   * Trust Relationship
+     * add the repo path to the token.actions.githubusercontent.com:sub section.
+  
 
 ### Lambda
 
