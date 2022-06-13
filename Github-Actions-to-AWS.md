@@ -1,5 +1,8 @@
 Allows Github to push / configure AWS resources
 
+### Required Steps
+1. add Secret to your repo
+
 ### Lambda
 
 AWS expects you to manually copy a zip file to your Lambda function whenever the code is update.  These are steps to configure a github action workflow to automatically zip and push the code to the function whenever the main branch is updated.
