@@ -13,3 +13,11 @@ Lambda layers
 # AWS Secrets Manager
 
 Working with Secrets using Python: https://docs.aws.amazon.com/code-samples/latest/catalog/code-catalog-python-example_code-secretsmanager.html
+
+# AWS SES
+
+## Contact Lists (and Subscriptions)
+
+Managing lists is only done via the aws cli.
+
+https://docs.aws.amazon.com/ses/latest/dg/sending-email-list-management.html
