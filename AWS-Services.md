@@ -7,6 +7,9 @@ IAM Policy Evaluation Logic: [https://docs.aws.amazon.com/IAM/latest/UserGuide/r
 # AWS Lambda
 https://aws.amazon.com/premiumsupport/knowledge-center/lambda-import-module-error-python/
 
+Lambda layers
+- build layer on a windows desktop: https://wahlnetwork.com/2020/07/28/how-to-create-aws-lambda-layers-for-python/
+
 # AWS Secrets Manager
 
 Working with Secrets using Python: https://docs.aws.amazon.com/code-samples/latest/catalog/code-catalog-python-example_code-secretsmanager.html
